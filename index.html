@@ -1,0 +1,118 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chinmaya M | DevOps & Cloud Engineer</title>
+  <meta name="description" content="Portfolio of Chinmaya M: DevOps and cloud engineer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    // apply saved theme before paint
+    if (localStorage.getItem("theme") === "dark" ||
+        (!localStorage.getItem("theme") && matchMedia("(prefers-color-scheme: dark)").matches)) {
+      document.documentElement.classList.add("dark");
+    }
+  </script>
+</head>
+<body>
+  <header class="header">
+    <a href="#greeting" class="logo"><span class="brace">&lt;</span><span id="logo-name"></span><span class="brace">/&gt;</span></a>
+    <input type="checkbox" id="menu-btn" class="menu-btn" />
+    <label for="menu-btn" class="menu-icon" aria-label="Menu"><span class="navicon"></span></label>
+    <nav>
+      <ul class="menu">
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact Me</a></li>
+        <li>
+          <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Greeting -->
+    <section id="greeting" class="greeting reveal">
+      <div class="greeting-text">
+        <h1>Hi all, I'm <span id="hero-name"></span> <span class="wave">👋</span></h1>
+        <p class="role" id="hero-role"></p>
+        <p class="subtitle" id="hero-greeting"></p>
+        <div class="socials" id="hero-socials"></div>
+        <div class="buttons">
+          <a href="#contact" class="btn">Contact me</a>
+          <a id="resume-btn" class="btn btn-outline" download>Download my resume</a>
+        </div>
+      </div>
+      <div class="greeting-art" aria-hidden="true">
+        <div class="terminal">
+          <div class="terminal-bar"><span></span><span></span><span></span><em>pipeline.sh</em></div>
+          <pre id="terminal-body"></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- What I do -->
+    <section id="skills" class="section reveal">
+      <h2 class="section-title">What I do</h2>
+      <p class="section-subtitle">I automate delivery and build cloud infrastructure on AWS</p>
+      <div id="what-i-do"></div>
+      <h3 class="sub-heading">Technical skills</h3>
+      <div class="skill-groups" id="skill-groups"></div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section reveal">
+      <h2 class="section-title">Education</h2>
+      <div id="education-list"></div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section reveal">
+      <h2 class="section-title">Experience</h2>
+      <div class="exp-grid" id="experience-list"></div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section reveal">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-subtitle">Cloud infrastructure and automation pipelines I've built</p>
+      <div id="project-groups"></div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="section reveal">
+      <h2 class="section-title">Certifications 🏆</h2>
+      <div class="cert-grid" id="cert-list"></div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact reveal">
+      <div>
+        <h2 class="section-title">Reach Out to me! ☎️</h2>
+        <p class="section-subtitle">Open to DevOps and cloud roles. Want to discuss a project, or just say hi? My inbox is open.</p>
+        <div class="contact-lines" id="contact-lines"></div>
+        <div class="socials" id="contact-socials"></div>
+      </div>
+      <div class="contact-art" aria-hidden="true">📬</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Thanks for visiting!</p>
+  </footer>
+
+  <button id="to-top" class="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
