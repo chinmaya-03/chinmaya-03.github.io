@@ -126,14 +126,9 @@ const portfolio = {
 
   certifications: [
     {
-      title: "AWS Solutions Architect – Associate",
-      issuer: "Certification Program, Ethnus (VIT) · Apr 2025",
+      title: "AWS Solutions Architect – Associate Training",
+      issuer: "Training program by Ethnus (VIT) · Apr 2025",
       icon: "fa-brands fa-aws",
-    },
-    {
-      title: "Full-Stack Certification (MERN)",
-      issuer: "Ethnus",
-      icon: "fa-solid fa-layer-group",
     },
   ],
 };
